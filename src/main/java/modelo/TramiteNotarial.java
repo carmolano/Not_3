@@ -34,6 +34,7 @@ public class TramiteNotarial {
         if (this == o) return true;
         if (o == null || getClass() != o.getClass()) return false;
         TramiteNotarial that = (TramiteNotarial) o;
+        return Objects.equals(numeroTramite, that.numeroTramite);
 
     }
 
