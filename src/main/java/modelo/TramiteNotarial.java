@@ -4,8 +4,6 @@ import java.util.Objects;
 
 public class TramiteNotarial {
 
-
-
     private String numeroTramite;
     private String cliente;
     private String tipoTramite;
